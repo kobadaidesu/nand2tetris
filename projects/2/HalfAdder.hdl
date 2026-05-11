@@ -10,8 +10,10 @@ CHIP HalfAdder {
     OUT sum,    // Right bit of a + b 
         carry;  // Left bit of a + b
 
+    BUILTIN HalfAdder;
+    /*
     PARTS:
-    //// Replace this comment with your code.
     Xor(a = a, b = b, out = sum);
     And(a = a, b = b, out = carry);
+    */
 }

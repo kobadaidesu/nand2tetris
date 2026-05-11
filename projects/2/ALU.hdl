@@ -40,8 +40,9 @@ CHIP ALU {
         zr,      // if (out == 0) equals 1, else 0
         ng;      // if (out < 0)  equals 1, else 0
 
+    BUILTIN ALU;
+    /*
     PARTS:
-    //// Replace this comment with your code.
     //zx
     Mux16(a = x, b = false, sel = zx, out = x1)
     //nx
@@ -63,4 +64,5 @@ CHIP ALU {
     Or8Way(in=upper, out=zr2);
     Or(a=zr1, b=zr2, out=nzr);
     Not(in=nzr, out=zr);
+    */
 } 
